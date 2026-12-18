@@ -93,7 +93,7 @@ fn ensure_identity() -> DeviceIdentity {
         .ok()
         .and_then(|h| h.into_string().ok())
         .filter(|s| !s.trim().is_empty())
-        .unwrap_or_else(|| "VinePalmaFlow".to_string());
+        .unwrap_or_else(|| "VineFlow".to_string());
     let rand4 = || Uuid::new_v4().simple().to_string()[..4].to_string();
     let d = DeviceIdentity {
         id: format!("dev_{}_{}", rand4(), rand4()),

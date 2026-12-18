@@ -54,7 +54,7 @@ export function OnboardingDialog({ onClose }: { onClose: () => void }) {
               🌿
             </span>
             <div>
-              <h1 className="text-lg font-semibold text-base-800 dark:text-base-100">欢迎使用 VinePalmaFlow</h1>
+              <h1 className="text-lg font-semibold text-base-800 dark:text-base-100">欢迎使用 VineFlow</h1>
               <p className="text-xs text-base-400">纯本地 · 零账号 · 数据永远留在你的设备上</p>
             </div>
           </div>

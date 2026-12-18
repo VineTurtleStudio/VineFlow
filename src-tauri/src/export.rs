@@ -76,7 +76,7 @@ pub fn export_project_html(project: &Project, dest: &Path) -> Result<PathBuf, Er
 {body_html}
 </body>
 </html>"#,
-        title = esc(&format!("{} · VinePalmaFlow", m.name)),
+        title = esc(&format!("{} · VineFlow", m.name)),
         name = esc(&m.name),
         owner = esc(m.owner.as_deref().unwrap_or("—")),
         status = esc(&status_text),

@@ -1,6 +1,20 @@
 <div align="center">
 
-# 🌿 VinePalmaFlow
+🍇 **葡叶酱 · VineTurtle Studio**
+
+# VineFlow
+
+本地优先的项目管理与协作工具，数据是可直接用 Git 管的 Markdown / YAML
+
+`阅读与计划` · `现役` · `Tauri 2 + React`
+
+</div>
+
+---
+
+<div align="center">
+
+# 🌿 VineFlow
 
 **纯本地的项目管理与协作工具 — 不上云，但在局域网里像云一样协作**
 

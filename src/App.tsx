@@ -130,7 +130,7 @@ function BootScreen() {
         <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-brand-600 text-2xl text-white">
           🌿
         </div>
-        <p className="mt-3 text-sm text-base-400">VinePalmaFlow 正在启动…</p>
+        <p className="mt-3 text-sm text-base-400">VineFlow 正在启动…</p>
       </div>
     </div>
   );
@@ -155,7 +155,7 @@ function Welcome({ projectsCount }: { projectsCount: number }) {
       <div className="flex min-h-full items-center justify-center p-8">
         <div className="w-full max-w-2xl">
           <h1 className="text-center text-2xl font-semibold text-base-800 dark:text-base-100">
-            欢迎使用 VinePalmaFlow 🌿
+            欢迎使用 VineFlow 🌿
           </h1>
           <p className="mt-2 text-center text-sm text-base-500 dark:text-base-400">
             {projectsCount > 0

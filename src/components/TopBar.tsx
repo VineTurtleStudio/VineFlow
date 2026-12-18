@@ -22,7 +22,7 @@ export function TopBar() {
           🌿
         </span>
         <span className="text-sm font-semibold text-base-800 dark:text-base-100">
-          VinePalmaFlow
+          VineFlow
         </span>
       </div>
 
