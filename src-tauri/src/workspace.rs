@@ -799,12 +799,14 @@ mod tests {
         assert!(ext.join("project.md").is_file());
         assert!(std::path::Path::new(&project.folder).is_absolute());
 
+        let canonical = fs::canonicalize(&ext).unwrap();
+        let canonical_str = canonical.to_string_lossy().to_string();
         let summaries = list_projects(&ws).unwrap();
         let found = summaries.iter().find(|s| s.meta.id == project.meta.id).expect("外部项目应出现在列表");
-        assert_eq!(found.folder, ext.to_string_lossy());
+        assert_eq!(found.folder, canonical_str);
 
         let round = read_project_by_id(&ws, &project.meta.id).unwrap();
-        assert_eq!(round.folder, ext.to_string_lossy());
+        assert_eq!(round.folder, canonical_str);
 
         unlink_external(&ws, &project.folder).unwrap();
         assert!(!list_projects(&ws).unwrap().iter().any(|s| s.meta.id == project.meta.id));
@@ -847,10 +849,16 @@ mod tests {
     fn folder_key_stability() {
         assert_eq!(folder_key("alpha"), "alpha");
         assert_eq!(folder_key("beta"), "beta");
-        let abs = "/home/user/我的 项目";
+        // 绝对路径在 Windows（C:\...）与类 Unix（/home/...）上的写法不同，
+        // 用当前平台的写法，否则 Windows 上 Path::is_absolute 为 false，走不到哈希分支。
+        let (abs, abs2) = if cfg!(windows) {
+            (r"C:\home\user\我的 项目", r"C:\home\user\我的 项目2")
+        } else {
+            ("/home/user/我的 项目", "/home/user/我的 项目2")
+        };
         assert_ne!(folder_key(abs), abs);
         assert_eq!(folder_key(abs), folder_key(abs));
-        assert_ne!(folder_key("/home/user/我的 项目"), folder_key("/home/user/我的 项目2"));
+        assert_ne!(folder_key(abs), folder_key(abs2));
     }
 
     #[test]
