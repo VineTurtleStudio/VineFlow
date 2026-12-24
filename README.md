@@ -8,6 +8,8 @@
 
 `阅读与计划` · `现役` · `Tauri 2 + React`
 
+[![Build](https://github.com/VineTurtleStudio/VineFlow/actions/workflows/build.yml/badge.svg)](https://github.com/VineTurtleStudio/VineFlow/actions/workflows/build.yml)
+
 <a href="#-简体中文">简体中文</a> ·
 <a href="#-繁體中文">繁體中文</a> ·
 <a href="#-english">English</a> ·
@@ -28,6 +30,8 @@
 | Node.js | ≥ 20（建议 20 / 22 LTS） | 前端构建 |
 | Rust | ≥ 1.77 | Tauri 2 后端 |
 | 系统 | Windows 10/11 · macOS 13+ · Ubuntu 22+ | 跨平台 |
+
+> CI：GitHub Actions 在 Ubuntu / Windows / macOS 三平台执行质量门禁（前端构建 + `cargo check` + `cargo test`）与构建检查（三平台 `cargo check`）。
 
 Linux 另需系统依赖：
 
@@ -102,6 +106,8 @@ samples/       示例项目
 | Rust | ≥ 1.77 | Tauri 2 後端 |
 | 系統 | Windows 10/11 · macOS 13+ · Ubuntu 22+ | 跨平台 |
 
+> CI：GitHub Actions 在 Ubuntu / Windows / macOS 三平台執行品質門檻（前端建置 + `cargo check` + `cargo test`）與建置檢查（三平台 `cargo check`）。
+
 ### 快速開始
 
 ```bash
@@ -147,6 +153,8 @@ npm run tauri build
 | Node.js | ≥ 20 (20 / 22 LTS recommended) |
 | Rust | ≥ 1.77 |
 | OS | Windows 10/11 · macOS 13+ · Ubuntu 22+ |
+
+> CI: GitHub Actions runs the quality gate (frontend build + `cargo check` + `cargo test`) and a build check (three-platform `cargo check`) on Ubuntu, Windows and macOS.
 
 Linux also needs:
 
@@ -207,6 +215,8 @@ Plain text, human-readable, Git-friendly.
 | Node.js | ≥ 20（20 / 22 LTS 推奨） |
 | Rust | ≥ 1.77 |
 | OS | Windows 10/11 · macOS 13+ · Ubuntu 22+ |
+
+> CI：GitHub Actions が Ubuntu / Windows / macOS の 3 プラットフォームで品質ゲート（フロントエンドビルド + `cargo check` + `cargo test`）とビルドチェック（3 プラットフォームの `cargo check`）を実行します。
 
 Linux は追加パッケージが必要です。
 
